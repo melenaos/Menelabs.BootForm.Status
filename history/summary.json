@@ -58,20 +58,20 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1111,
-    "timeDay": 726,
-    "timeWeek": 493,
-    "timeMonth": 595,
-    "timeYear": 1111,
+    "time": 1109,
+    "timeDay": 798,
+    "timeWeek": 549,
+    "timeMonth": 606,
+    "timeYear": 1109,
     "dailyMinutesDown": {
       "2026-09-28": 0,
-      "2026-12-04": 0
+      "2026-12-04": 1
     }
   }
 ]
