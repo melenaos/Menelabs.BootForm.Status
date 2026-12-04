@@ -6,18 +6,16 @@
     "slug": "form-submissions",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1009,
     "timeDay": 2008,
-    "timeWeek": 991,
+    "timeWeek": 1025,
     "timeMonth": 817,
     "timeYear": 1009,
-    "dailyMinutesDown": {
-      "2026-12-04": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dashboard",
@@ -26,18 +24,16 @@
     "slug": "dashboard",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1086,
     "timeDay": 2740,
-    "timeWeek": 1192,
+    "timeWeek": 1239,
     "timeMonth": 841,
     "timeYear": 1086,
-    "dailyMinutesDown": {
-      "2026-12-04": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Notification Delivery",
@@ -52,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 547,
     "timeDay": 634,
-    "timeWeek": 373,
+    "timeWeek": 347,
     "timeMonth": 510,
     "timeYear": 547,
     "dailyMinutesDown": {}
@@ -62,19 +58,20 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1115,
-    "timeDay": 792,
-    "timeWeek": 469,
-    "timeMonth": 593,
-    "timeYear": 1115,
+    "time": 1111,
+    "timeDay": 726,
+    "timeWeek": 493,
+    "timeMonth": 595,
+    "timeYear": 1111,
     "dailyMinutesDown": {
-      "2026-09-28": 0
+      "2026-09-28": 0,
+      "2026-12-04": 0
     }
   }
 ]
