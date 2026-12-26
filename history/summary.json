@@ -4,19 +4,19 @@
     "url": "https://f.bootform.com/status/submissions",
     "icon": "https://icons.duckduckgo.com/ip3/f.bootform.com.ico",
     "slug": "form-submissions",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 926,
-    "timeDay": 489,
-    "timeWeek": 524,
-    "timeMonth": 669,
-    "timeYear": 926,
+    "time": 921,
+    "timeDay": 416,
+    "timeWeek": 496,
+    "timeMonth": 657,
+    "timeYear": 921,
     "dailyMinutesDown": {
-      "2026-12-26": 0
+      "2026-12-26": 1
     }
   },
   {
