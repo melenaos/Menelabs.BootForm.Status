@@ -13,7 +13,7 @@
     "time": 918,
     "timeDay": 530,
     "timeWeek": 613,
-    "timeMonth": 674,
+    "timeMonth": 683,
     "timeYear": 918,
     "dailyMinutesDown": {}
   },
@@ -22,18 +22,20 @@
     "url": "https://api.bootform.com/status/dashboard",
     "icon": "https://icons.duckduckgo.com/ip3/api.bootform.com.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 986,
-    "timeDay": 439,
-    "timeWeek": 396,
-    "timeMonth": 740,
-    "timeYear": 986,
-    "dailyMinutesDown": {}
+    "time": 985,
+    "timeDay": 635,
+    "timeWeek": 450,
+    "timeMonth": 759,
+    "timeYear": 985,
+    "dailyMinutesDown": {
+      "2026-12-28": 0
+    }
   },
   {
     "name": "Notification Delivery",
@@ -49,7 +51,7 @@
     "time": 515,
     "timeDay": 551,
     "timeWeek": 363,
-    "timeMonth": 379,
+    "timeMonth": 387,
     "timeYear": 515,
     "dailyMinutesDown": {}
   },
@@ -67,7 +69,7 @@
     "time": 1127,
     "timeDay": 516,
     "timeWeek": 2771,
-    "timeMonth": 1056,
+    "timeMonth": 1078,
     "timeYear": 1127,
     "dailyMinutesDown": {
       "2026-09-28": 0
