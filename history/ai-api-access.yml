@@ -1,7 +1,7 @@
 url: https://mcp.bootform.com/status/mcp
-status: down
-code: 503
-responseTime: 3068
-lastUpdated: 2027-01-01T23:14:20.022Z
+status: up
+code: 200
+responseTime: 1216
+lastUpdated: 2027-01-01T23:16:21.579Z
 startTime: 2026-08-28T21:25:52.887Z
 generator: Upptime <https://github.com/upptime/upptime>
