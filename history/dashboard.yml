@@ -1,7 +1,7 @@
 url: https://api.bootform.com/status/dashboard
-status: down
-code: 503
-responseTime: 3077
-lastUpdated: 2027-01-01T22:57:15.240Z
+status: up
+code: 200
+responseTime: 988
+lastUpdated: 2027-01-01T22:58:16.247Z
 startTime: 2026-08-28T21:25:51.712Z
 generator: Upptime <https://github.com/upptime/upptime>
