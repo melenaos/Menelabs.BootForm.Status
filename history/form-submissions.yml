@@ -1,7 +1,7 @@
 url: https://f.bootform.com/status/submissions
-status: down
-code: 503
-responseTime: 3079
-lastUpdated: 2027-01-01T23:07:53.028Z
+status: up
+code: 200
+responseTime: 2858
+lastUpdated: 2027-01-01T23:10:25.167Z
 startTime: 2026-08-28T21:25:51.001Z
 generator: Upptime <https://github.com/upptime/upptime>
