@@ -4,17 +4,17 @@
     "url": "https://f.bootform.com/status/submissions",
     "icon": "https://icons.duckduckgo.com/ip3/f.bootform.com.ico",
     "slug": "form-submissions",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.95%",
+    "uptimeDay": "99.94%",
     "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 923,
-    "timeDay": 1663,
-    "timeWeek": 815,
-    "timeMonth": 751,
-    "timeYear": 923,
+    "time": 919,
+    "timeDay": 1239,
+    "timeWeek": 782,
+    "timeMonth": 741,
+    "timeYear": 919,
     "dailyMinutesDown": {
       "2027-01-01": 1
     }
@@ -26,8 +26,8 @@
     "slug": "dashboard",
     "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1015,
@@ -36,7 +36,7 @@
     "timeMonth": 938,
     "timeYear": 1015,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-01": 1
     }
   },
   {
@@ -44,18 +44,20 @@
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 513,
-    "timeDay": 375,
-    "timeWeek": 367,
-    "timeMonth": 409,
-    "timeYear": 513,
-    "dailyMinutesDown": {}
+    "time": 533,
+    "timeDay": 1723,
+    "timeWeek": 705,
+    "timeMonth": 492,
+    "timeYear": 533,
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   },
   {
     "name": "AI / API Access",
