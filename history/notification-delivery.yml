@@ -1,7 +1,7 @@
 url: https://delivery.bootform.com/status/delivery
-status: down
-code: 503
-responseTime: 3075
-lastUpdated: 2027-01-01T23:17:28.428Z
+status: up
+code: 200
+responseTime: 393
+lastUpdated: 2027-01-01T23:18:35.188Z
 startTime: 2026-08-28T21:25:52.292Z
 generator: Upptime <https://github.com/upptime/upptime>
