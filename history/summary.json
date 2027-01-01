@@ -6,18 +6,16 @@
     "slug": "form-submissions",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 992,
     "timeDay": 2024,
     "timeWeek": 1367,
     "timeMonth": 1010,
     "timeYear": 992,
-    "dailyMinutesDown": {
-      "2027-01-01": 3
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dashboard",
@@ -60,19 +58,20 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1161,
-    "timeDay": 1785,
-    "timeWeek": 1304,
-    "timeMonth": 1263,
-    "timeYear": 1161,
+    "time": 1173,
+    "timeDay": 1892,
+    "timeWeek": 1402,
+    "timeMonth": 1303,
+    "timeYear": 1173,
     "dailyMinutesDown": {
-      "2026-09-28": 0
+      "2026-09-28": 0,
+      "2027-01-01": 0
     }
   }
 ]
