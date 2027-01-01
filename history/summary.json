@@ -24,8 +24,8 @@
     "slug": "dashboard",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1034,
@@ -33,28 +33,26 @@
     "timeWeek": 1322,
     "timeMonth": 1008,
     "timeYear": 1034,
-    "dailyMinutesDown": {
-      "2027-01-01": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Notification Delivery",
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 594,
-    "timeDay": 1860,
-    "timeWeek": 1219,
-    "timeMonth": 715,
+    "timeDay": 1716,
+    "timeWeek": 1176,
+    "timeMonth": 711,
     "timeYear": 594,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-01": 2
     }
   },
   {
