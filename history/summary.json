@@ -40,19 +40,19 @@
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 573,
-    "timeDay": 1822,
-    "timeWeek": 1094,
-    "timeMonth": 645,
-    "timeYear": 573,
+    "time": 575,
+    "timeDay": 1685,
+    "timeWeek": 1076,
+    "timeMonth": 651,
+    "timeYear": 575,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-01": 1
     }
   },
   {
