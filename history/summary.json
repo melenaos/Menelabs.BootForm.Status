@@ -4,17 +4,17 @@
     "url": "https://f.bootform.com/status/submissions",
     "icon": "https://icons.duckduckgo.com/ip3/f.bootform.com.ico",
     "slug": "form-submissions",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.71%",
+    "uptimeDay": "99.70%",
     "uptimeWeek": "99.96%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1006,
-    "timeDay": 2109,
-    "timeWeek": 1444,
-    "timeMonth": 1052,
-    "timeYear": 1006,
+    "time": 1003,
+    "timeDay": 1987,
+    "timeWeek": 1403,
+    "timeMonth": 1041,
+    "timeYear": 1003,
     "dailyMinutesDown": {
       "2027-01-01": 4
     }
@@ -24,19 +24,19 @@
     "url": "https://api.bootform.com/status/dashboard",
     "icon": "https://icons.duckduckgo.com/ip3/api.bootform.com.ico",
     "slug": "dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1093,
-    "timeDay": 1902,
-    "timeWeek": 1596,
-    "timeMonth": 1186,
-    "timeYear": 1093,
+    "time": 1088,
+    "timeDay": 1817,
+    "timeWeek": 1548,
+    "timeMonth": 1170,
+    "timeYear": 1088,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-01": 1
     }
   },
   {
@@ -46,8 +46,8 @@
     "slug": "notification-delivery",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 672,
@@ -55,29 +55,27 @@
     "timeWeek": 1400,
     "timeMonth": 921,
     "timeYear": 672,
-    "dailyMinutesDown": {
-      "2027-01-01": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "AI / API Access",
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1191,
-    "timeDay": 1900,
-    "timeWeek": 1497,
-    "timeMonth": 1352,
-    "timeYear": 1191,
+    "time": 1186,
+    "timeDay": 1814,
+    "timeWeek": 1450,
+    "timeMonth": 1334,
+    "timeYear": 1186,
     "dailyMinutesDown": {
       "2026-09-28": 0,
-      "2027-01-01": 0
+      "2027-01-01": 1
     }
   }
 ]
