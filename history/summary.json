@@ -6,8 +6,8 @@
     "slug": "form-submissions",
     "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.71%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1006,
@@ -16,7 +16,7 @@
     "timeMonth": 1052,
     "timeYear": 1006,
     "dailyMinutesDown": {
-      "2027-01-01": 3
+      "2027-01-01": 4
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://api.bootform.com/status/dashboard",
     "icon": "https://icons.duckduckgo.com/ip3/api.bootform.com.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1081,
-    "timeDay": 1834,
-    "timeWeek": 1538,
-    "timeMonth": 1152,
-    "timeYear": 1081,
+    "time": 1093,
+    "timeDay": 1902,
+    "timeWeek": 1596,
+    "timeMonth": 1186,
+    "timeYear": 1093,
     "dailyMinutesDown": {
-      "2027-01-01": 1
+      "2027-01-01": 0
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 674,
-    "timeDay": 1801,
-    "timeWeek": 1442,
-    "timeMonth": 932,
-    "timeYear": 674,
+    "time": 672,
+    "timeDay": 1727,
+    "timeWeek": 1400,
+    "timeMonth": 921,
+    "timeYear": 672,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-01": 1
     }
   },
   {
@@ -64,19 +64,20 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1179,
-    "timeDay": 1821,
-    "timeWeek": 1421,
-    "timeMonth": 1317,
-    "timeYear": 1179,
+    "time": 1191,
+    "timeDay": 1900,
+    "timeWeek": 1497,
+    "timeMonth": 1352,
+    "timeYear": 1191,
     "dailyMinutesDown": {
-      "2026-09-28": 0
+      "2026-09-28": 0,
+      "2027-01-01": 0
     }
   }
 ]
