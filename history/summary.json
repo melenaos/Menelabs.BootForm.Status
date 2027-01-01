@@ -4,19 +4,19 @@
     "url": "https://f.bootform.com/status/submissions",
     "icon": "https://icons.duckduckgo.com/ip3/f.bootform.com.ico",
     "slug": "form-submissions",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 960,
-    "timeDay": 1808,
-    "timeWeek": 1162,
-    "timeMonth": 901,
-    "timeYear": 960,
+    "time": 966,
+    "timeDay": 1814,
+    "timeWeek": 1199,
+    "timeMonth": 923,
+    "timeYear": 966,
     "dailyMinutesDown": {
-      "2027-01-01": 0
+      "2027-01-01": 1
     }
   },
   {
@@ -60,17 +60,17 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1137,
-    "timeDay": 1793,
-    "timeWeek": 1045,
-    "timeMonth": 1184,
-    "timeYear": 1137,
+    "time": 1151,
+    "timeDay": 2048,
+    "timeWeek": 1234,
+    "timeMonth": 1237,
+    "timeYear": 1151,
     "dailyMinutesDown": {
       "2026-09-28": 0
     }
