@@ -22,38 +22,38 @@
     "url": "https://api.bootform.com/status/dashboard",
     "icon": "https://icons.duckduckgo.com/ip3/api.bootform.com.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1034,
-    "timeDay": 1690,
-    "timeWeek": 1322,
-    "timeMonth": 1008,
-    "timeYear": 1034,
-    "dailyMinutesDown": {}
+    "time": 1047,
+    "timeDay": 1828,
+    "timeWeek": 1419,
+    "timeMonth": 1051,
+    "timeYear": 1047,
+    "dailyMinutesDown": {
+      "2027-01-01": 0
+    }
   },
   {
     "name": "Notification Delivery",
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 594,
-    "timeDay": 1716,
-    "timeWeek": 1176,
-    "timeMonth": 711,
-    "timeYear": 594,
-    "dailyMinutesDown": {
-      "2027-01-01": 2
-    }
+    "time": 612,
+    "timeDay": 1854,
+    "timeWeek": 1296,
+    "timeMonth": 771,
+    "timeYear": 612,
+    "dailyMinutesDown": {}
   },
   {
     "name": "AI / API Access",
