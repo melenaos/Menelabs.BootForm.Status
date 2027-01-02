@@ -40,18 +40,20 @@
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 733,
-    "timeDay": 1891,
-    "timeWeek": 1586,
-    "timeMonth": 1068,
-    "timeYear": 733,
-    "dailyMinutesDown": {}
+    "time": 729,
+    "timeDay": 1821,
+    "timeWeek": 1539,
+    "timeMonth": 1051,
+    "timeYear": 729,
+    "dailyMinutesDown": {
+      "2027-01-02": 1
+    }
   },
   {
     "name": "AI / API Access",
