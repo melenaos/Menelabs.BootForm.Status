@@ -6,8 +6,8 @@
     "slug": "form-submissions",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1047,
@@ -15,9 +15,7 @@
     "timeWeek": 1573,
     "timeMonth": 1163,
     "timeYear": 1047,
-    "dailyMinutesDown": {
-      "2027-01-02": 2
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dashboard",
@@ -26,8 +24,8 @@
     "slug": "dashboard",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1141,
@@ -35,9 +33,7 @@
     "timeWeek": 1711,
     "timeMonth": 1293,
     "timeYear": 1141,
-    "dailyMinutesDown": {
-      "2027-01-02": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Notification Delivery",
@@ -46,8 +42,8 @@
     "slug": "notification-delivery",
     "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 759,
@@ -56,7 +52,7 @@
     "timeMonth": 1114,
     "timeYear": 759,
     "dailyMinutesDown": {
-      "2027-01-02": 0
+      "2027-01-02": 1
     }
   },
   {
@@ -64,17 +60,17 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.82%",
+    "uptimeDay": "99.78%",
     "uptimeWeek": "99.97%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1222,
-    "timeDay": 1948,
-    "timeWeek": 1671,
-    "timeMonth": 1430,
-    "timeYear": 1222,
+    "time": 1231,
+    "timeDay": 1984,
+    "timeWeek": 1710,
+    "timeMonth": 1453,
+    "timeYear": 1231,
     "dailyMinutesDown": {
       "2026-09-28": 0,
       "2027-01-02": 3
