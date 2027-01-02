@@ -6,8 +6,8 @@
     "slug": "form-submissions",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1091,
@@ -15,28 +15,26 @@
     "timeWeek": 1721,
     "timeMonth": 1273,
     "timeYear": 1091,
-    "dailyMinutesDown": {
-      "2027-01-02": 1
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Dashboard",
     "url": "https://api.bootform.com/status/dashboard",
     "icon": "https://icons.duckduckgo.com/ip3/api.bootform.com.ico",
     "slug": "dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1173,
-    "timeDay": 1987,
-    "timeWeek": 1813,
-    "timeMonth": 1368,
-    "timeYear": 1173,
+    "time": 1167,
+    "timeDay": 1930,
+    "timeWeek": 1770,
+    "timeMonth": 1350,
+    "timeYear": 1167,
     "dailyMinutesDown": {
-      "2027-01-02": 1
+      "2027-01-02": 2
     }
   },
   {
