@@ -4,19 +4,19 @@
     "url": "https://f.bootform.com/status/submissions",
     "icon": "https://icons.duckduckgo.com/ip3/f.bootform.com.ico",
     "slug": "form-submissions",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1071,
-    "timeDay": 2048,
-    "timeWeek": 1662,
-    "timeMonth": 1225,
-    "timeYear": 1071,
+    "time": 1084,
+    "timeDay": 2092,
+    "timeWeek": 1706,
+    "timeMonth": 1257,
+    "timeYear": 1084,
     "dailyMinutesDown": {
-      "2027-01-02": 4
+      "2027-01-02": 1
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://api.bootform.com/status/dashboard",
     "icon": "https://icons.duckduckgo.com/ip3/api.bootform.com.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.73%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1158,
-    "timeDay": 1930,
-    "timeWeek": 1762,
-    "timeMonth": 1333,
-    "timeYear": 1158,
+    "time": 1173,
+    "timeDay": 1987,
+    "timeWeek": 1813,
+    "timeMonth": 1368,
+    "timeYear": 1173,
     "dailyMinutesDown": {
-      "2027-01-02": 4
+      "2027-01-02": 0
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "https://delivery.bootform.com/status/delivery",
     "icon": "https://icons.duckduckgo.com/ip3/delivery.bootform.com.ico",
     "slug": "notification-delivery",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.71%",
+    "uptimeWeek": "99.96%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 784,
-    "timeDay": 1927,
-    "timeWeek": 1711,
-    "timeMonth": 1169,
-    "timeYear": 784,
+    "time": 780,
+    "timeDay": 1870,
+    "timeWeek": 1668,
+    "timeMonth": 1152,
+    "timeYear": 780,
     "dailyMinutesDown": {
-      "2027-01-02": 3
+      "2027-01-02": 4
     }
   },
   {
@@ -64,20 +64,20 @@
     "url": "https://mcp.bootform.com/status/mcp",
     "icon": "https://icons.duckduckgo.com/ip3/mcp.bootform.com.ico",
     "slug": "ai-api-access",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.81%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1249,
-    "timeDay": 2020,
-    "timeWeek": 1767,
-    "timeMonth": 1496,
-    "timeYear": 1249,
+    "time": 1254,
+    "timeDay": 2025,
+    "timeWeek": 1779,
+    "timeMonth": 1506,
+    "timeYear": 1254,
     "dailyMinutesDown": {
       "2026-09-28": 0,
-      "2027-01-02": 2
+      "2027-01-02": 3
     }
   }
 ]
